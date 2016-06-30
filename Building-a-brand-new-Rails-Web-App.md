@@ -1,0 +1,7 @@
+- [ ] Understand the Context
+- [ ] Setup
+  - [ ] Check pre-requisites
+  - [ ] Install Software
+- [ ] Generate Rails Template App
+  - [ ] Commands (Rails Command Prompt)
+    - [ ] Rails new <Rails Application Name>
