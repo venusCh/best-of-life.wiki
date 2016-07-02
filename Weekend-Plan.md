@@ -1,4 +1,4 @@
 - [ ] Brooklyn on Bike (scouting for locations)
 - [ ] Search for apartment
 - [x] Plan a quick getaway
-- [ ] Add comments to Users on reGive
+- [x] Add comments to Users on reGive
