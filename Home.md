@@ -1,1 +1,7 @@
-Welcome to the best-of-life wiki!
+- [x] Reminder emails to regive
+- [x] Add objects to my wishlist
+- [ ] Add comments on users
+  - [ ] comments on objects (based on feedback)
+- [ ] Integrate with Google API for showing books in autocomplete
+  - [ ] Implement autocomplete
+  - [ ] Pull book cover picture using Google API
