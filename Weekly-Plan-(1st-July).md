@@ -1,7 +1,8 @@
 - [ ] Brooklyn on Bike (scouting for locations)
 - [ ] Search for apartment
   - [x] Send queries for details and visit
-  - [ ] Search for more apartments
+  - [x] Search for more apartments & send queries
+  - [ ] do few more searches
 - [x] Plan a quick getaway
 - [x] Add comments to Users on reGive
 - [x] Add [reGive todo list](https://github.com/venusCh/best-of-life/wiki/Todos) onto wiki
