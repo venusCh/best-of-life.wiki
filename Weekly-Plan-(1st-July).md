@@ -1,0 +1,9 @@
+- [ ] Brooklyn on Bike (scouting for locations)
+- [ ] Search for apartment
+  - [x] Send queries for details and visit
+  - [ ] Search for more apartments
+- [x] Plan a quick getaway
+- [x] Add comments to Users on reGive
+- [x] Add reGive todo list onto wiki
+- [ ] Panel discussion on [Teenage Brain & Substance Abuse](http://livestream.com/newyorkacademyofsciences/TeenAddiction)
+- [ ] [Warren's message](https://www.facebook.com/moveon/videos/10153533408700493/)
