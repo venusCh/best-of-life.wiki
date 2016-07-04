@@ -1,4 +1,4 @@
-- [ ] Brooklyn on Bike (scouting for locations)
+- [x] Brooklyn on Bike (scouting for locations)
 - [ ] Search for apartment
   - [x] Send queries for details and visit
   - [x] Search for more apartments & send queries
