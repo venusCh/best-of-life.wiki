@@ -7,5 +7,5 @@
 - [x] Add comments to Users on reGive
 - [x] Add [reGive todo list](https://github.com/venusCh/best-of-life/wiki/Todos) onto wiki
 - [ ] Panel discussion on [Teenage Brain & Substance Abuse](http://livestream.com/newyorkacademyofsciences/TeenAddiction)
-- [ ] Watch [Warren's message](https://www.facebook.com/moveon/videos/10153533408700493/)
+- [x] Watch [Warren's message](https://www.facebook.com/moveon/videos/10153533408700493/)
 - [ ] Checkout David's resource links
