@@ -6,4 +6,4 @@
 - [x] Add comments to Users on reGive
 - [x] Add reGive todo list onto wiki
 - [ ] Panel discussion on [Teenage Brain & Substance Abuse](http://livestream.com/newyorkacademyofsciences/TeenAddiction)
-- [ ] [Warren's message](https://www.facebook.com/moveon/videos/10153533408700493/)
+- [ ] Watch [Warren's message](https://www.facebook.com/moveon/videos/10153533408700493/)
