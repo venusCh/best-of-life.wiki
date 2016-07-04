@@ -8,7 +8,7 @@
 - [ ] Integrate with Google API for showing books in autocomplete
   - [ ] Implement autocomplete
   - [ ] Pull book cover picture using Google API
-- [ ] Search by keywords
+- [x] Search by keywords
 - [ ] Filter by availability
 - [ ] Improve performance
   - [ ] Caching
