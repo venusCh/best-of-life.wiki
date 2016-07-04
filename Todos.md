@@ -1,7 +1,39 @@
 - [x] Reminder emails to regive
 - [x] Add objects to my wishlist
 - [ ] Add comments on users
-  - [ ] comments on objects (based on feedback)
+  - [x] create new Comments model and link to Users
+  - [ ] create a form so users can give rating and comments together
+  - [ ] design the layout for displaying user ratings & comments
+- [ ] comments on objects (based on feedback)
 - [ ] Integrate with Google API for showing books in autocomplete
   - [ ] Implement autocomplete
   - [ ] Pull book cover picture using Google API
+- [ ] Search by keywords
+- [ ] Filter by availability
+- [ ] Improve performance
+  - [ ] Caching
+  - [ ] Resizing images for less storage
+  - [ ] Add indices in database for search speed
+  - [ ] Refactoring code
+    - [ ] Make viewers simple by moving logic back to controller
+    - [ ] Simplify controllers by moving business logic into models/helpers
+- [ ] Security Review of the App
+  - [ ] Audit for sensitive information left in the repo
+  - [ ] SQL injection
+  - [ ] Tools for exposing hacking loopholes
+- [ ] Add confirmation dialogue for "ReGive"
+- [ ] Provide next steps when the transfer doesn't happen
+- [ ] Location/proximity based search results
+- [ ] Complete Inbox/Sent messages feature
+  - [ ] Fix why user details are mixed up
+  - [ ] Add profile pics so they can see the sender
+  - [ ] Provide "next steps" inside conversations for confirm giving/getting
+- [ ] Replicate and fix issue of index going into a loop
+- [ ] Provide filters on the search results page
+- [ ] Create User settings
+  - [ ] range/proximity of search results
+  - [ ] list only available items in search results
+  - [ ] listings per page
+- [ ] Styling for mobile devices
+- [ ] Design a Giving score/metric
+  - [ ] Make giving count only when the actual transfer happens
