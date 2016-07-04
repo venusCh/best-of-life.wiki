@@ -10,3 +10,4 @@
 - [x] Watch [Warren's message](https://www.facebook.com/moveon/videos/10153533408700493/)
 - [ ] Checkout David's resource links
 - [x] Get bike helmet & lock
+- [x] Filming for LINY and editing the clips
