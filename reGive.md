@@ -37,3 +37,6 @@
 - [ ] Styling for mobile devices
 - [ ] Design a Giving score/metric
   - [ ] Make giving count only when the actual transfer happens
+- [ ] Get reGive url and make sure it doesn't show aws address
+- [ ] Get reGive email and change the emails to that address
+- [ ] Write welcome email to new users
