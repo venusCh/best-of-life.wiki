@@ -11,3 +11,4 @@
 - [ ] Checkout David's resource links
 - [x] Get bike helmet & lock
 - [x] Filming for LINY and editing the clips
+- [ ] Break the existing platform projects link them to one place
