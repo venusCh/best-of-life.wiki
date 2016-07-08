@@ -1,3 +1,9 @@
+#### Release Plan
+- [ ] Give it to family and friends
+- [ ] Observe what they do as they figure out the app
+- [ ] Actually share few books using the app with friends
+
+#### Backlog
 - [x] Reminder emails to regive
 - [x] Add objects to my wishlist
 - [ ] Add comments on users
