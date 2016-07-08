@@ -16,3 +16,22 @@
 - [ ] Toxic acids and crap raining from their industries
 - [ ] Massacres by trees to humans
 - [ ] Buffet of the tress that eat exotic meat
+
+#### More is better?
+- [ ] Find the note that has some examples
+- [ ] Elaborate these examples
+- [ ] Look for reasons why people think more is better in these examples
+
+#### Describe facial features of different people in words
+- [ ] Find pictures of people from each country
+- [ ] Write the dominant features of each country
+- [ ] Ask someone to read your description and ask them to guess the country
+- [ ] Quick sketches of people from different countries
+- [ ] Evolutionary theories on why features evolved the way they did
+- [ ] Environmental advantage theories of certain features
+
+#### We The People
+- [ ] Give users a way to enter money allocated for various projects
+  - [ ] Location
+  - [ ] Government division that the money was allocated to
+  - [ ] Order number that 
