@@ -57,4 +57,5 @@
 
 
 #### Down The Drain
-- [ ] Volunteer and connect with Oceanic 
+- [ ] Volunteer and connect with [Oceanic Society](https://www.oceanicsociety.org/about)
+- [ ] Identify the chemicals we dump into our drains that end up in oceans
