@@ -47,8 +47,11 @@
 - [ ] A low tech solution can be found at [AR Ware](https://vimeo.com/138487008)
 
 #### Life In New York
-- [ ] 
-
+- [ ] Editing of the footage
+- [ ] Check the inventory available and categorize into themes
+- [ ] Identify whats missing
+- [ ] Scout for locations and identify spots of interest
+- [ ] Schedule filming of those themes
 
 #### History On The Roll
 
