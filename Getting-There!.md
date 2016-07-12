@@ -45,3 +45,13 @@
   - [ ] Fabrics that become stiff and **inelastic**
   - [ ] Fabrics that resist cutting or tearing
 - [ ] A low tech solution can be found at [AR Ware](https://vimeo.com/138487008)
+
+#### Life In New York
+- [ ] 
+
+
+#### History On The Roll
+
+
+#### Down The Drain
+- [ ] Volunteer and connect with Oceanic 
