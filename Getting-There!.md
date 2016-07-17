@@ -57,5 +57,17 @@
 
 
 #### Down The Drain
-- [ ] Volunteer and connect with [Oceanic Society](https://www.oceanicsociety.org/about)
-- [ ] Identify the chemicals we dump into our drains that end up in oceans
+- [ ] Find out partners for making colorful bathroom tiles
+- [ ] Find out who can actually print a coffee table book
+- [ ] Create a coffee table book and bathroom tile prints
+  - [ ] Volunteer and connect with [Oceanic Society](https://www.oceanicsociety.org/about)
+    - [ ] Identify the chemicals we dump into our drains that end up in oceans
+    - [ ] Identify the quantities of these chemicals we dump
+    - [ ] Expand on detergents
+    - [ ] Expand on shampoos
+    - [ ] Expand on body soaps
+    - [ ] Identify the pills we take
+      - [ ] Find out what are their affects on marine life
+    - [ ] Also identify the industrial chemicals being dumped
+  - [ ] Refine and water color the scenes
+  - [ ] Expand on Filter feeders!
