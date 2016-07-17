@@ -65,7 +65,10 @@
   - [ ] Color the illustrations in water color
 - [ ] Create a final draft with own illustrations
 - [ ] Find out agents who publish your genre
-  - [ ] Find out books in historical & coffee-table category
+  - [ ] Search for books in historical & coffee-table category
+    - [ ] Check if something similar already exists
+  - [ ] How can you contact the agents from the books published?
+  - [ ] Is there a directory of agents that I can search?
 - [ ] Send the final draft to agents
 
 #### Down The Drain
