@@ -54,7 +54,19 @@
 - [ ] Schedule filming of those themes
 
 #### History On The Roll
-
+- [ ] Create a draft version with reduced time-span
+  - [ ] Get more key events that shaped the course of history later on
+    - [ ] Get visual representation of these events
+    - [ ] Write a brief summary and how it affected the course of history later
+- [ ] Validate the draft version with historians
+  - [ ] Incorporate feedback into the draft
+- [ ] Draw sketches of these events
+  - [ ] Finalize a style that's unique and decent to master
+  - [ ] Color the illustrations in water color
+- [ ] Create a final draft with own illustrations
+- [ ] Find out agents who publish your genre
+  - [ ] Find out books in historical & coffee-table category
+- [ ] Send the final draft to agents
 
 #### Down The Drain
 - [ ] Find out partners for making colorful bathroom tiles
