@@ -1,3 +1,14 @@
+#### First things first
+- [ ] Restore motivation
+  - [ ] Get small successes and build on them
+    - [ ] release reGive to friends & family
+      - [ ] CSS designs for reGive
+      - [ ] email accounts
+      - [ ] verify workflow issues
+      - [ ] actually give books using reGive
+    - [ ] Finish first draft of History on the Roll (in binder!)
+    - [ ] Draw sketches of Down the Drain (in binder!)
+
 #### Up In The Sky
 - [ ] Create the portfolio
   - [ ] Get pictures of landmarks
