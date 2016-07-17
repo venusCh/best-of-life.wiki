@@ -22,7 +22,7 @@
 - [ ] Elaborate these examples
 - [ ] Look for reasons why people think more is better in these examples
 
-#### Describe facial features of different people in words
+#### Describe features of different people in words
 - [ ] Find pictures of people from each country
 - [ ] Write the dominant features of each country
 - [ ] Ask someone to read your description and ask them to guess the country
