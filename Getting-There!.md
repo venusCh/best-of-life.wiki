@@ -86,6 +86,8 @@
     - [ ] Also identify the industrial chemicals being dumped
   - [ ] Refine and water color the scenes
   - [ ] Expand on Filter feeders!
+- [ ] Send the draft to agents in the genre
+  - [ ] Find out agents that are interested in your kind of work
 
 #### The Book
 - [ ] Connect with writers who published novels recently
