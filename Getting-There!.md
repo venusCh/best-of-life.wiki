@@ -71,3 +71,11 @@
     - [ ] Also identify the industrial chemicals being dumped
   - [ ] Refine and water color the scenes
   - [ ] Expand on Filter feeders!
+
+#### The Book
+- [ ] Write down the major themes
+- [ ] Review all the existing notes
+- [ ] Plot elements
+  - [ ] Empathy that is off the charts, takes him places/times
+  - [ ] Fractals at so many levels
+- [ ] Identify the areas that need deep dive
