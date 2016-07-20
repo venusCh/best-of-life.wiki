@@ -1,6 +1,7 @@
 #### First things first
 - [ ] Restore motivation
   - [ ] Get small successes and build on them
+    - [ ] More muscle and less fat. [Get fit](Get Fit)
     - [ ] release reGive to friends & family
       - [ ] CSS designs for reGive
       - [ ] email accounts
