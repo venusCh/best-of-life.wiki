@@ -2,7 +2,7 @@
 - [ ] Restore motivation
   - [ ] Get small successes and build on them
     - [ ] 1. More muscle and less fat. [Get fit](https://github.com/venusCh/best-of-life/wiki/Getting-There!#get-fit)
-    - [ ] 2. release reGive to friends & family
+    - [ ] 2. Release reGive to friends & family
       - [ ] CSS designs for reGive
       - [ ] email accounts
       - [ ] verify workflow issues
