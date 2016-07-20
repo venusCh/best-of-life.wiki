@@ -19,7 +19,8 @@
   - [ ] bike & swim recovery
   - [ ] repeat!!
   - [ ] long distance endurance bike or hike once a week
-- [ ] closed fists on your knees, forearms touching your thighs
+- [ ] status
+  - [ ] closed fists on your knees, forearms touching your thighs
   - [ ] more than 2 inches of belly measured from under
 
 #### Up In The Sky
