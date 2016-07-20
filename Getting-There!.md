@@ -19,7 +19,7 @@
   - [ ] bike & swim recovery
   - [ ] repeat!!
   - [ ] long distance endurance bike or hike once a week
-- [ ] status
+- [ ] Progress report
   - [ ] closed fists on your knees, forearms touching your thighs
   - [ ] more than 2 inches of belly measured from under
 
