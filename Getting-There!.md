@@ -1,14 +1,15 @@
 #### First things first
 - [ ] Restore motivation
   - [ ] Get small successes and build on them
-    - [ ] More muscle and less fat. [Get fit](https://github.com/venusCh/best-of-life/wiki/Getting-There!#get-fit)
-    - [ ] release reGive to friends & family
+    - [ ] 1. More muscle and less fat. [Get fit](https://github.com/venusCh/best-of-life/wiki/Getting-There!#get-fit)
+    - [ ] 2. release reGive to friends & family
       - [ ] CSS designs for reGive
       - [ ] email accounts
       - [ ] verify workflow issues
       - [ ] actually give books using reGive
-    - [ ] Finish first draft of History on the Roll (in binder!)
     - [ ] Draw sketches of Down the Drain (in binder!)
+    - [ ] Finish first draft of History on the Roll (in binder!)
+    - [ ] Keep filming for Life in New York (Saturday mornings)
 
 #### Get Fit
 - [ ] Eat right, work out
