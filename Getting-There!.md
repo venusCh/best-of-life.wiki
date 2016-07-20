@@ -10,6 +10,9 @@
     - [ ] Finish first draft of History on the Roll (in binder!)
     - [ ] Draw sketches of Down the Drain (in binder!)
 
+#### Get Fit
+- [ ] 
+
 #### Up In The Sky
 - [ ] Create the portfolio
   - [ ] Get pictures of landmarks
