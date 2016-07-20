@@ -1,7 +1,7 @@
 #### First things first
 - [ ] Restore motivation
   - [ ] Get small successes and build on them
-    - [ ] More muscle and less fat. [Get fit](Get Fit)
+    - [ ] More muscle and less fat. [Get fit](https://github.com/venusCh/best-of-life/wiki/Getting-There!#get-fit)
     - [ ] release reGive to friends & family
       - [ ] CSS designs for reGive
       - [ ] email accounts
@@ -11,7 +11,14 @@
     - [ ] Draw sketches of Down the Drain (in binder!)
 
 #### Get Fit
-- [ ] 
+- [ ] Eat right, work out
+- [ ] Sleep well
+- [ ] Strength training
+  - [ ] 5x5 workout
+  - [ ] long walk faster recovery
+  - [ ] bike & swim recovery
+  - [ ] repeat!!
+  - [ ] long distance endurance bike or hike once a week
 
 #### Up In The Sky
 - [ ] Create the portfolio
