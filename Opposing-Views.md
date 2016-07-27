@@ -1,7 +1,3 @@
-#### Feminism
-- [ ] [Myth of Gender Wage Gap](https://www.youtube.com/watch?v=1oqyrflOQFc)
-- [ ] [Feminism 2.0](https://www.youtube.com/watch?v=ZR9FHKKbMZo)
-
 #### Isms
 - [ ] [Socialism Makes People Selfish](https://www.youtube.com/watch?v=l3GfCmbPDN0)
 - [ ] [Is Capitalism Moral](https://www.youtube.com/watch?v=fJr2RO7g7jI)
@@ -16,6 +12,10 @@
 - [ ] [Why You Should Love Fossil Fuel?](https://www.youtube.com/watch?v=49Teja5YNCo)
 - [ ] [Are GMOs Good or Bad?](https://www.youtube.com/watch?v=HSten18rI9A)
 - [ ] [Global Priorities Bigger than Climate Change](https://www.ted.com/talks/bjorn_lomborg_sets_global_priorities)
+
+#### Feminism
+- [ ] [Myth of Gender Wage Gap](https://www.youtube.com/watch?v=1oqyrflOQFc)
+- [ ] [Feminism 2.0](https://www.youtube.com/watch?v=ZR9FHKKbMZo)
 
 #### Global Issues
 - [ ] [Do 97% of Climate Scientists Really Agree?](https://www.youtube.com/watch?v=cgp5_8ETbbw)
