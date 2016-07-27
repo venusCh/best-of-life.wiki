@@ -38,4 +38,4 @@
 - [ ] [Are You on the Wrong Side of History?](https://www.youtube.com/watch?v=ikjZo7w4pq8)
 
 
-* yet to watch
+\* yet to watch
