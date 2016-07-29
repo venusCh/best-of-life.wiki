@@ -30,7 +30,7 @@
 
 #### Technology Innovation
 - [ ] [This computer will grow your food in the future](http://www.ted.com/talks/caleb_harper_this_computer_will_grow_your_food_in_the_future)
-- [ ] [Let's design social media that drives real change*](http://www.ted.com/talks/wael_ghonim_let_s_design_social_media_that_drives_real_change)
+- [ ] [Let's design social media that drives real change](http://www.ted.com/talks/wael_ghonim_let_s_design_social_media_that_drives_real_change)
 - [ ] [The key to growth? Race with the machines](https://www.ted.com/talks/erik_brynjolfsson_the_key_to_growth_race_em_with_em_the_machines)
 
 #### Philosophy
