@@ -24,6 +24,49 @@
   - [ ] closed fists on your knees, forearms touching your thighs
   - [ ] more than 2 inches of belly measured from under
 
+#### Down The Drain
+- [ ] Find out partners for making colorful bathroom tiles
+- [ ] Find out who can actually print a coffee table book
+- [ ] Create a coffee table book and bathroom tile prints
+  - [ ] Volunteer and connect with [Oceanic Society](https://www.oceanicsociety.org/about)
+    - [ ] Identify the chemicals we dump into our drains that end up in oceans
+    - [ ] Identify the quantities of these chemicals we dump
+    - [ ] Expand on detergents
+    - [ ] Expand on shampoos
+    - [ ] Expand on body soaps
+    - [ ] Identify the pills we take
+      - [ ] Find out what are their affects on marine life
+    - [ ] Also identify the industrial chemicals being dumped
+  - [ ] Refine and water color the scenes
+  - [ ] Expand on Filter feeders!
+- [ ] Send the draft to agents in the genre
+  - [ ] Find out agents that are interested in your kind of work
+
+#### History On The Roll
+- [ ] Create a draft version with reduced time-span
+  - [ ] Get more key events that shaped the course of history later on
+    - [ ] Get visual representation of these events
+    - [ ] Write a brief summary and how it affected the course of history later
+- [ ] Validate the draft version with historians
+  - [ ] Incorporate feedback into the draft
+- [ ] Draw sketches of these events
+  - [ ] Finalize a style that's unique and decent to master
+  - [ ] Color the illustrations in water color
+- [ ] Create a final draft with own illustrations
+- [ ] Find out agents who publish your genre
+  - [ ] Search for books in historical & coffee-table category
+    - [ ] Check if something similar already exists
+  - [ ] How can you contact the agents from the books published?
+  - [ ] Is there a directory of agents that I can search?
+- [ ] Send the final draft to agents
+
+#### Life In New York
+- [ ] Editing of the footage
+- [ ] Check the inventory available and categorize into themes
+- [ ] Identify whats missing
+- [ ] Scout for locations and identify spots of interest
+- [ ] Schedule filming of those themes
+
 #### Up In The Sky
 - [ ] Create the portfolio
   - [ ] Get pictures of landmarks
@@ -74,49 +117,6 @@
   - [ ] Fabrics that become stiff and **inelastic**
   - [ ] Fabrics that resist cutting or tearing
 - [ ] A low tech solution can be found at [AR Ware](https://vimeo.com/138487008)
-
-#### Life In New York
-- [ ] Editing of the footage
-- [ ] Check the inventory available and categorize into themes
-- [ ] Identify whats missing
-- [ ] Scout for locations and identify spots of interest
-- [ ] Schedule filming of those themes
-
-#### History On The Roll
-- [ ] Create a draft version with reduced time-span
-  - [ ] Get more key events that shaped the course of history later on
-    - [ ] Get visual representation of these events
-    - [ ] Write a brief summary and how it affected the course of history later
-- [ ] Validate the draft version with historians
-  - [ ] Incorporate feedback into the draft
-- [ ] Draw sketches of these events
-  - [ ] Finalize a style that's unique and decent to master
-  - [ ] Color the illustrations in water color
-- [ ] Create a final draft with own illustrations
-- [ ] Find out agents who publish your genre
-  - [ ] Search for books in historical & coffee-table category
-    - [ ] Check if something similar already exists
-  - [ ] How can you contact the agents from the books published?
-  - [ ] Is there a directory of agents that I can search?
-- [ ] Send the final draft to agents
-
-#### Down The Drain
-- [ ] Find out partners for making colorful bathroom tiles
-- [ ] Find out who can actually print a coffee table book
-- [ ] Create a coffee table book and bathroom tile prints
-  - [ ] Volunteer and connect with [Oceanic Society](https://www.oceanicsociety.org/about)
-    - [ ] Identify the chemicals we dump into our drains that end up in oceans
-    - [ ] Identify the quantities of these chemicals we dump
-    - [ ] Expand on detergents
-    - [ ] Expand on shampoos
-    - [ ] Expand on body soaps
-    - [ ] Identify the pills we take
-      - [ ] Find out what are their affects on marine life
-    - [ ] Also identify the industrial chemicals being dumped
-  - [ ] Refine and water color the scenes
-  - [ ] Expand on Filter feeders!
-- [ ] Send the draft to agents in the genre
-  - [ ] Find out agents that are interested in your kind of work
 
 #### The Book
 - [ ] Connect with writers who published novels recently
