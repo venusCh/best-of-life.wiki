@@ -38,6 +38,8 @@
       - [ ] Find out what are their affects on marine life
     - [ ] Also identify the industrial chemicals being dumped
   - [ ] Refine and water color the scenes
+    - [ ] Identify one major point to make in each scene
+    - [ ] How best to identify this point?
   - [ ] Expand on Filter feeders!
 - [ ] Send the draft to agents in the genre
   - [ ] Find out agents that are interested in your kind of work
