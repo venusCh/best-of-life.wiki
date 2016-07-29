@@ -15,7 +15,6 @@
 - [ ] [Our refugee system is failing. Here's how we can fix it*](http://www.ted.com/talks/alexander_betts_our_refugee_system_is_failing_here_s_how_we_can_fix_it)
 
 #### Culture & society
-- [ ] [How to find work you love*](https://www.ted.com/talks/scott_dinsmore_how_to_find_work_you_love)
 
 #### Feminism
 - [ ] [Myth of Gender Wage Gap](https://www.youtube.com/watch?v=1oqyrflOQFc)
