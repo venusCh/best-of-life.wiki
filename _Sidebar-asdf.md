@@ -1,8 +1,11 @@
 - [Getting There!](https://github.com/venusCh/best-of-life/wiki/Getting-There!)
 - [Learnings](https://github.com/venusCh/best-of-life/wiki/Don't-worry-about-making-mistakes,-just-don't-repeat-them!)
 
-##### Projects
+##### Current Projects
 - [reGive](https://github.com/venusCh/best-of-life/wiki/reGive)
+- [Down the Drain](https://github.com/venusCh/best-of-life/wiki/Down-the-Drain)
+- [History on the Roll](https://github.com/venusCh/best-of-life/wiki/History-On-The-Roll)
+- [Life in New York](https://github.com/venusCh/best-of-life/wiki/Life-In-New-York) 
 
 ##### Debates
 - [Opposing Views](https://github.com/venusCh/best-of-life/wiki/Opposing-Views)
