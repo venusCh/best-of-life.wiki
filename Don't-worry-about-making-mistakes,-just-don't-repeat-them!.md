@@ -13,3 +13,4 @@
 - [ ] 2. `display: table-cell` on the child divs
 - [ ] 3. `border-botton-left-radius: 0px` so the textarea and button seem jointed
 - [ ] 4. `float: left` to make sure textarea and button are aligned vertically?!
+- [ ] 5. for textarea set `width: 100%` and for button set `width: 1%`
