@@ -24,7 +24,7 @@
   - [ ] closed fists on your knees, forearms touching your thighs
   - [ ] more than 2 inches of belly measured from under
 
-#### Projects
+#### All Projects
 - [Down The Drain](https://github.com/venusCh/best-of-life/wiki/Down-the-Drain)
 - [Life in New York](https://github.com/venusCh/best-of-life/wiki/Life-In-New-York)
 - [Up In The Sky](https://github.com/venusCh/best-of-life/wiki/Up-In-the-Sky)
