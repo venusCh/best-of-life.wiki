@@ -1,0 +1,17 @@
+#### History On The Roll
+- [ ] Create a draft version with reduced time-span
+  - [ ] Get more key events that shaped the course of history later on
+    - [ ] Get visual representation of these events
+    - [ ] Write a brief summary and how it affected the course of history later
+- [ ] Validate the draft version with historians
+  - [ ] Incorporate feedback into the draft
+- [ ] Draw sketches of these events
+  - [ ] Finalize a style that's unique and decent to master
+  - [ ] Color the illustrations in water color
+- [ ] Create a final draft with own illustrations
+- [ ] Find out agents who publish your genre
+  - [ ] Search for books in historical & coffee-table category
+    - [ ] Check if something similar already exists
+  - [ ] How can you contact the agents from the books published?
+  - [ ] Is there a directory of agents that I can search?
+- [ ] Send the final draft to agents
