@@ -1,4 +1,4 @@
-#### Down The Drain
+#### Down The Drain (work to do)
 - [ ] Find out partners for making colorful bathroom tiles
 - [ ] Find out who can actually print a coffee table book
 - [ ] Create a coffee table book and bathroom tile prints
