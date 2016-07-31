@@ -4,5 +4,5 @@
 - [ ] Full details [here](https://www.youtube.com/watch?v=rc3Q_J8fva4)
 
 ##### CSS Styling
-- [ ] Have a syntax reference ready
+- [ ] Do yourself a favor: have syntax reference ready!
 - [ ] CSS, SCSS and SASS use different syntax to specify styling rules
