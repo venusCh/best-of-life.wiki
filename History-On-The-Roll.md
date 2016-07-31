@@ -5,6 +5,7 @@
     - [ ] Write a brief summary and how it affected the course of history later
 - [ ] Validate the draft version with historians
   - [ ] Incorporate feedback into the draft
+  - [ ] **create a powerpoint slide show!**
 - [ ] Draw sketches of these events
   - [ ] Finalize a style that's unique and decent to master
   - [ ] Color the illustrations in water color
