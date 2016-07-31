@@ -10,7 +10,9 @@
 
 ##### Create a reply textarea with button attached to it
 - [ ] 1. `display: table` on the top div
-- [ ] 2. `display: table-cell` on the child divs
+- [ ] 2. `display: table-cell` on textarea and button div
 - [ ] 3. `border-botton-left-radius: 0px` so the textarea and button seem jointed
-- [ ] 4. `float: left` to make sure textarea and button are aligned vertically?!
-- [ ] 5. for textarea set `width: 100%` and for button set `width: 1%`
+- [ ] 4. `float: left` on textarea so it's vertically aligned with button?!
+- [ ] 5. `vertical-align: middle` on the button
+- [ ] 6. for textarea set `width: 100%` and for button set `width: 1%`
+- [ ] 7. add padding left/right generously on button div
