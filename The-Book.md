@@ -1,0 +1,17 @@
+#### The Book
+- [ ] Connect with writers who published novels recently
+- [ ] Find out the agents who publish works similar to your genre
+- [ ] Write the book
+  - [ ] Get clarity of content
+    - [ ] Write down the major themes
+    - [ ] Review all the existing notes
+    - [ ] Plot elements
+      - [ ] Empathy that is off the charts, takes him places/times
+      - [ ] Fractals at so many levels
+    - [ ] Identify the areas that need deep dive
+  - [ ] Figure out the how to narrate the story
+    - [ ] Is first person narrative the best way to tell this story?
+    - [ ] What should each chapter convey?
+    - [ ] How do order these chapters?
+    - [ ] Clarify overall flow of story
+- [ ] Send the script to agents
