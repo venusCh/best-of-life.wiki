@@ -5,4 +5,5 @@
 
 ##### CSS Styling
 - [ ] Do yourself a favor: have syntax reference ready!
+- [ ] Avoid inheritence like hell. It becomes too complicated with cascading over cascading
 - [ ] CSS, SCSS and SASS use different syntax to specify styling rules
