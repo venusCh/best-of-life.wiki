@@ -7,7 +7,7 @@
 - [ ] Do yourself a favor: have syntax reference ready!
 - [ ] Avoid inheritence like hell. It becomes too complicated with cascading over cascading
 - [ ] CSS, SCSS and SASS use different syntax to specify styling rules
-- [ ] box-sizing is an interesting property, be careful
+- [ ] box-sizing is an interesting property, watch out
 
 ##### Create a reply textarea with button attached to it
 - [ ] 1. `display: table` on the top div
