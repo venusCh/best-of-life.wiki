@@ -12,7 +12,8 @@
 - [ ] 1. `display: table` on the top div
 - [ ] 2. `display: table-cell` on textarea and button div
 - [ ] 3. `border-botton-left-radius: 0px` so the textarea and button seem jointed
-- [ ] 4. `float: left` on textarea so it's vertically aligned with button?!
-- [ ] 5. `vertical-align: middle` on the button
-- [ ] 6. for textarea set `width: 100%` and for button set `width: 1%`
-- [ ] 7. add padding left/right generously on button div
+- [ ] 4. `border-left: 0` on the button so there is no double line at the joint
+- [ ] 5. `float: left` on textarea so it's vertically aligned with button?!
+- [ ] 6. `vertical-align: middle` on the button
+- [ ] 7. for textarea set `width: 100%` and for button set `width: 1%`
+- [ ] 8. add padding left/right generously on button div
