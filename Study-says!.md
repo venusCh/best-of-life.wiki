@@ -1,0 +1,7 @@
+- [ ] Build platform for people to add studies
+- [ ] Summarize the study findings
+- [ ] Tools to describe 
+  - [ ] the strength of the methodology
+  - [ ] objectiveness
+  - [ ] funding sources
+- [ ] How can you make this not riggable?
