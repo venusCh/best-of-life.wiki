@@ -35,3 +35,4 @@
 - [Safety Underwear](https://github.com/venusCh/best-of-life/wiki/Safety-Underwear)
 - [The Book](https://github.com/venusCh/best-of-life/wiki/The-Book)
 - [Timelapse Art](https://github.com/venusCh/best-of-life/wiki/Timelapse-Art) 
+- [Study says!](https://github.com/venusCh/best-of-life/wiki/Study-says!)
