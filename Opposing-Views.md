@@ -16,7 +16,7 @@
 
 #### Culture & society
 - [ ] [War on Boys](https://youtu.be/OFpYj0E-yb4)
-
+- [ ] [Why is modern art so bad?](https://youtu.be/lNI07egoefc)
 #### Feminism
 - [ ] [Myth of Gender Wage Gap](https://www.youtube.com/watch?v=1oqyrflOQFc)
 - [ ] [Feminism 2.0](https://www.youtube.com/watch?v=ZR9FHKKbMZo)
