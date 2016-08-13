@@ -38,7 +38,7 @@
 #### Philosophy
 - [ ] [Where do Good and Evil Come From?](https://www.youtube.com/watch?v=xliyujhwhNM)
 - [ ] [Are You on the Wrong Side of History?](https://www.youtube.com/watch?v=ikjZo7w4pq8)
-
+- [ ] [Is Evil Rational?](https://youtu.be/ryA8PafooQ4)
 
 
 \* _yet to watch_
