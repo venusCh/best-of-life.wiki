@@ -12,7 +12,7 @@
 - [ ] [Why You Should Love Fossil Fuel?](https://www.youtube.com/watch?v=49Teja5YNCo)
 - [ ] [Are GMOs Good or Bad?](https://www.youtube.com/watch?v=HSten18rI9A)
 - [ ] [Global Priorities Bigger than Climate Change](https://www.ted.com/talks/bjorn_lomborg_sets_global_priorities)
-- [ ] [Our refugee system is failing. Here's how we can fix it*](http://www.ted.com/talks/alexander_betts_our_refugee_system_is_failing_here_s_how_we_can_fix_it)
+- [ ] [Our refugee system is failing. Here's how we can fix it](http://www.ted.com/talks/alexander_betts_our_refugee_system_is_failing_here_s_how_we_can_fix_it)
 
 #### Culture & society
 - [ ] [War on Boys](https://youtu.be/OFpYj0E-yb4)
@@ -41,4 +41,3 @@
 - [ ] [Is Evil Rational?](https://youtu.be/ryA8PafooQ4)
 
 
-\* _yet to watch_
