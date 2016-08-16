@@ -13,3 +13,4 @@
 - [ ] [Hunts Point Produce Market](https://www.youtube.com/watch?v=6xbhwlIdnd8)
 - [ ] [Hunts Point Produce Distributors](http://www.huntspointproducemkt.com/directory/)
 - [ ] [California - Fruits, vegetables & nuts](http://www.slate.com/articles/health_and_science/explainer/2013/07/california_grows_all_of_our_fruits_and_vegetables_what_would_we_eat_without.html)
+- [ ] [Exports of produce to foreign countries by US States](http://www.ers.usda.gov/data-products/state-export-data.aspx)
