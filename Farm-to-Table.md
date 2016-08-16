@@ -9,6 +9,9 @@
 - [ ] [Map of Hunts Point](https://www.google.com/maps/@40.8076378,-73.8743716,1636m/data=!3m1!1e3)
 - [ ] [Hunts Point Fish Market](https://www.youtube.com/watch?v=weibZae2wYk)
 - [ ] [Hunts Point Fish Distributors](http://www.newfultonfishmarket.com/Company_Roster.htm)
+- [ ] [Hauling a big catch on a Freezing Trawler](https://www.youtube.com/watch?v=UlOtjxufybM)
+- [ ] [Pollock Fishing in Bearing Sea, Alaska](https://www.youtube.com/watch?v=U3FZ-yY6xGk)
+- [ ] [Fishing & processing on a Freezing Trawler](https://www.youtube.com/watch?v=xv9YbO51syk)
 
 ##### Produce supply chain
 - [ ] [Hunts Point Produce Market](https://www.youtube.com/watch?v=6xbhwlIdnd8)
