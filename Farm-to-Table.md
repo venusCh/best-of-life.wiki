@@ -19,7 +19,7 @@
 - [ ] [California - Fruits, vegetables & nuts](http://www.slate.com/articles/health_and_science/explainer/2013/07/california_grows_all_of_our_fruits_and_vegetables_what_would_we_eat_without.html)
 - [ ] [Exports of produce to foreign countries by US States](http://www.ers.usda.gov/data-products/state-export-data.aspx)
 
-##### Industrial Agriculture
+##### State of the Planet
 - [ ] [State of Oceans](http://oe-community.com/node/37866)
 - [ ] [State of Land](http://oe-community.com/node/37538)
 - [ ] [State of Natural Capital](http://oe-community.com/node/37046)
