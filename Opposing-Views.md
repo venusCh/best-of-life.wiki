@@ -32,6 +32,7 @@
 - [ ] [The Other Inconvenient Truth](http://www.ted.com/talks/jonathan_foley_the_other_inconvenient_truth)
 - [ ] [Intricate Economoics of Terrorism](http://www.ted.com/talks/loretta_napoleoni_the_intricate_economics_of_terrorism)
 - [ ] [Global Corruption's Hidden Players](http://www.ted.com/talks/charmian_gooch_meet_global_corruption_s_hidden_players)
+- [ ] [The Risky Politics of Progress](https://www.ted.com/talks/jonathan_tepperman_the_risky_politics_of_progress)
 
 #### Technology Innovation
 - [ ] [This computer will grow your food in the future](http://www.ted.com/talks/caleb_harper_this_computer_will_grow_your_food_in_the_future)
