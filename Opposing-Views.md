@@ -13,6 +13,7 @@
 - [ ] [Are GMOs Good or Bad?](https://www.youtube.com/watch?v=HSten18rI9A)
 - [ ] [Global Priorities Bigger than Climate Change](https://www.ted.com/talks/bjorn_lomborg_sets_global_priorities)
 - [ ] [Our refugee system is failing. Here's how we can fix it](http://www.ted.com/talks/alexander_betts_our_refugee_system_is_failing_here_s_how_we_can_fix_it)
+- [ ] [The Secret prisons you've never heard of](http://www.ted.com/talks/will_potter_the_secret_us_prisons_you_ve_never_heard_of_before)
 
 #### Culture & society
 - [ ] [War on Boys](https://youtu.be/OFpYj0E-yb4)
@@ -28,6 +29,8 @@
 - [ ] [Rockefeller: The Richest American Ever Lived](https://www.youtube.com/watch?v=PYqrFBm7qdA)
 - [ ] [The Midle East Problem](https://www.youtube.com/watch?v=8EDW88CBo-8)
 - [ ] [The Other Inconvenient Truth](http://www.ted.com/talks/jonathan_foley_the_other_inconvenient_truth)
+- [ ] [Intricate Economoics of Terrorism](http://www.ted.com/talks/loretta_napoleoni_the_intricate_economics_of_terrorism)
+- [ ] [Global Corruption's Hidden Players](http://www.ted.com/talks/charmian_gooch_meet_global_corruption_s_hidden_players)
 
 #### Technology Innovation
 - [ ] [This computer will grow your food in the future](http://www.ted.com/talks/caleb_harper_this_computer_will_grow_your_food_in_the_future)
