@@ -18,3 +18,7 @@
 - [ ] 6. `vertical-align: middle` on the button
 - [ ] 7. for textarea set `width: 100%` and for button set `width: 1%`
 - [ ] 8. add padding left/right generously on button div
+
+##### Setting up AWS ssh console
+
+##### Starting AWS Elastic Beastalk for Rails 
