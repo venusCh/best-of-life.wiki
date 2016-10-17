@@ -24,7 +24,7 @@
   - [ ] closed fists on your knees, forearms touching your thighs
   - [ ] more than 2 inches of belly measured from under
 
-#### All Projects
+#### All Projects (Add success indicators to these projects!)
 - [Down The Drain](https://github.com/venusCh/best-of-life/wiki/Down-the-Drain)
 - [Life in New York](https://github.com/venusCh/best-of-life/wiki/Life-In-New-York)
 - [Up In The Sky](https://github.com/venusCh/best-of-life/wiki/Up-In-the-Sky)
@@ -36,3 +36,5 @@
 - [The Book](https://github.com/venusCh/best-of-life/wiki/The-Book)
 - [Timelapse Art](https://github.com/venusCh/best-of-life/wiki/Timelapse-Art) 
 - [Study says!](https://github.com/venusCh/best-of-life/wiki/Study-says!)
+- [Land Lease under Eminent Domain](https://github.com/venusCh/best-of-life/wiki/Land-Lease-Under-Eminent-Domain)
+- [Circle of Prosperity is shrinking?](https://github.com/venusCh/best-of-life/wiki/Circle-of-Prosperity-is-Shrinking%3F)
