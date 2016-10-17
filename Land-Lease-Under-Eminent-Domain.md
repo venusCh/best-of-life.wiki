@@ -1,0 +1,5 @@
+- [ ] More rigorous references to the current executive summary
+- [ ] History of land lease
+- [ ] History of Eminent Domain
+- [ ] Land Lease across the world
+  - [ ] China
