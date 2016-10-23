@@ -4,3 +4,4 @@
 - [ ] Land Lease across the world
   - [ ] China
   - [ ] [Land reforms](https://www.academia.edu/Documents/in/Land_reform)
+  - [ ] Cuba land lease
