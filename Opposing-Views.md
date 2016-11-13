@@ -15,6 +15,7 @@
 - [ ] [Our refugee system is failing. Here's how we can fix it](http://www.ted.com/talks/alexander_betts_our_refugee_system_is_failing_here_s_how_we_can_fix_it)
 - [ ] [The Secret prisons you've never heard of](http://www.ted.com/talks/will_potter_the_secret_us_prisons_you_ve_never_heard_of_before)
 - [ ] [The New American Dream](https://www.ted.com/talks/courtney_martin_the_new_american_dream)
+- [ ] [Income Inequality is Good](https://www.youtube.com/watch?v=1e35Vf-9n8E)
 
 #### Culture & society
 - [ ] [War on Boys](https://youtu.be/OFpYj0E-yb4)
