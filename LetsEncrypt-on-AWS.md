@@ -15,7 +15,7 @@ sudo echo "email = venusiimc@gmail.com" >> /etc/letsencrypt/config.ini
 
 *###* use Certbot (**WORKS, needs code changes**)  
 /opt/letsencrypt/certbot-auto certonly --manual  
----> https://github.com/venusCh/best-of-life/commit/5448d2ede48dc794ad6710dad636e62f1f71fc87
+--> https://github.com/venusCh/best-of-life/commit/5448d2ede48dc794ad6710dad636e62f1f71fc87
 
 *#* Renew command for Crontab (DOESN'T WORK)
 *#* /opt/letsencrypt/letsencrypt-auto renew --config /etc/letsencrypt/config.ini --agree-tos && apachectl graceful
