@@ -13,7 +13,7 @@ sudo echo "email = venusiimc@gmail.com" >> /etc/letsencrypt/config.ini
 *#* Generate certificate! (DOESN'T WORK)  
 *#*/opt/letsencrypt/letsencrypt-auto certonly --webroot -w /var/app/current/app -d giversapp.org -d www.giversapp.org --config #/etc/letsencrypt/config.ini --agree-tos
 
-*###* use Certbot (WORKS, needs code changes)  
+*###* use Certbot (**WORKS, needs code changes**)  
 /opt/letsencrypt/certbot-auto certonly --manual  
 ---> https://github.com/venusCh/best-of-life/commit/5448d2ede48dc794ad6710dad636e62f1f71fc87
 
