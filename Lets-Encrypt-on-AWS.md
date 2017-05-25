@@ -10,5 +10,5 @@ sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt
 sudo echo "rsa-key-size = 4096" >> /etc/letsencrypt/config.ini  
 sudo echo "email = venusiimc@gmail.com" >> /etc/letsencrypt/config.ini
 
-*#* Generate certificate!
+*#* Generate certificate!  
 /opt/letsencrypt/letsencrypt-auto certonly --webroot -w /var/app/current/app -d giversapp.org -d www.giversapp.org --config /etc/letsencrypt/config.ini --agree-tos
