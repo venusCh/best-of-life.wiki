@@ -1,0 +1,11 @@
+- [ ] AWS Console `sudo /opt/letsencrypt/certbot-auto certonly --manual --debug`
+  - [ ] provide www.giversapp.org when asked for domain
+- [ ] Local repo `rails g controller pages` See [commit](https://github.com/venusCh/best-of-life/commit/0408d5a8f10fd193dfa9802537722e2643da3c46) for reference
+- [ ] Take the cipher in first step and add to PagesController
+- [ ] update routes.rb with `get '/.well-known/acme-challenge/:id' => 'pages#letsencrypt'`
+- [ ] git commit and push
+- [ ] eb deploy Givers
+- [ ] Hit continue in first step!
+- [ ] Make sure the keys generated are in `/etc/letsencrypt/live/www.giversapp.org/`
+- [ ] Restart Ngnix `sudo /etc/init.d/nginx/nginx restart`
+
