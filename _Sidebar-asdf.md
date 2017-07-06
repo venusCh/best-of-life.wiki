@@ -1,5 +1,6 @@
 - [Getting There!](https://github.com/venusCh/best-of-life/wiki/Getting-There!)
 - [Don't repeat mistakes!](https://github.com/venusCh/best-of-life/wiki/Don't-worry-about-making-mistakes,-just-don't-repeat-them!)
+- [Renew SSL](https://github.com/venusCh/best-of-life/wiki/Renew-LetsEncrypt-Cert)
 
 ##### Current Projects
 - [reGive](https://github.com/venusCh/best-of-life/wiki/reGive)
